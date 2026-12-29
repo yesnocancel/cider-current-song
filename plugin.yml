@@ -1,0 +1,11 @@
+ce_prefix: current-song
+identifier: yesnocancel.current-song
+name: Go to Current Song
+description: "Cmd+L (Ctrl+L on Windows and Linux) opens the album or playlist the current song is playing from and scrolls to the song, like in Apple Music."
+version: 1.0.0
+author: Fabian Hartmann
+repo: https://github.com/yesnocancel/cider-current-song
+pluginKitVersion: "4"
+entry:
+  plugin.js:
+    type: main
