@@ -8,10 +8,27 @@ A [Cider](https://cider.sh) plugin that adds Apple Music's **Cmd+L**: it opens t
 
 ## Install
 
-1. Copy `plugin.js` and `plugin.yml` into a folder named `yesnocancel.current-song` inside Cider's `plugins` directory:
-   - macOS: `~/Library/Application Support/cider/plugins/`
-   - Linux: `~/.config/cider/plugins/`
-2. In Cider, open Settings → Extensions → Plugins and enable **Go to Current Song**.
+With Cider 4.1 running, paste this into your browser's address bar and confirm the prompt in Cider:
+
+```
+cider://install-plugin?url=https://github.com/yesnocancel/cider-current-song/archive/refs/heads/main.zip
+```
+
+Or open it from a terminal:
+
+- Linux: `xdg-open 'cider://install-plugin?url=https://github.com/yesnocancel/cider-current-song/archive/refs/heads/main.zip'`
+- macOS: `open 'cider://install-plugin?url=https://github.com/yesnocancel/cider-current-song/archive/refs/heads/main.zip'`
+
+Then enable **Go to Current Song** in Settings → Extensions → Plugins.
+
+To update, open the same link again.
+
+### Manual install
+
+Copy `plugin.js` and `plugin.yml` into a folder named `yesnocancel.current-song` inside Cider's `plugins` directory, then restart Cider and enable the plugin as above:
+
+- macOS: `~/Library/Application Support/cider/plugins/`
+- Linux: `~/.config/cider/plugins/`
 
 ## Limits
 
