@@ -32,7 +32,7 @@ Copy `plugin.js` and `plugin.yml` into a folder named `yesnocancel.current-song`
 
 ## Limits
 
-Tested with library albums and playlists on Cider 4.1.0 for macOS. Finding the song in the list relies on the markup of Cider's album and playlist pages, so a Cider update can break the scrolling.
+Tested with library albums and playlists on Cider 4.1.0 for macOS and Linux. Finding the song in the list relies on the markup of Cider's album and playlist pages, so a Cider update can break the scrolling.
 
 ## License
 
